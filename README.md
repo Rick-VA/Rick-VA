@@ -16,9 +16,6 @@ Here are some ideas to get you started:
 -->
 
 
-<b>About me</b>
-- 💼 Working as a software developer at <a href="https://github.com/brainhivenl">brainhive </a>
-
 
 
 
